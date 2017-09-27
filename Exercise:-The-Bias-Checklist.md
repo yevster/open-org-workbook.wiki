@@ -17,6 +17,7 @@ The following checklist covers several documented phenomena that lead humans to 
 
 ☐ **Have you already done something nice (however small) for this person?** This one's a bit more subtle than reciprocity, but no less powerful. Subscribe to the mailing list of a major political party, and you will be inundated with requests to fill out a survey or make a small donation (e.g. $1). These are effective solicitation techniques, because once you have done something positive for someone, you become more likely to do something even bigger for that person. [Foot In The Door](https://en.wikipedia.org/wiki/Foot-in-the-door_technique)
 
+
 # Avoiding biases.
 Knowing about a bias may not be enough to prevent its effects. Many of us just aren't that good at correcting ourselves. This is why it's crucial to take steps wherever possible to avoid biases:
 
