@@ -9,7 +9,12 @@ Bias is the single greatest threat to the open organization. This is no exaggera
 The following checklist covers several documented phenomena that lead humans to make irrational and incorrect decisions.
 
 # The bias checklist
+## Biases toward/against people
+☐ **Has this person done a favor for you?** If so, you are more likely to impulsively do something that feels like a favor to them. This principle of reciprocity is very powerful. This is why when charities send you solicitations by mail, they will often include address labels, calendars, other cheap goodies. When you feel like you've been given something, you are more likely to find yourself giving something back. Reciprocity is especially dangerous in an open organization, where the odds of two contributors having to evaluate each other's contributions are drastically higher. [(Positive Reciprocity)](https://en.wikipedia.org/wiki/Reciprocity_(social_psychology))
 
+☐ **Has this person done something unfavorable to you?** Reciprocity works both ways. Even if you can swear up and down that you're not the type who bears a grudge, if someone has previously rejected contributions from you, be especially alert for the desire to reject a contribution from them. [(Negative Reciprocity)](https://en.wikipedia.org/wiki/Reciprocity_(social_psychology)).
+
+☐ **Has someone else done something particularly favorable or unfavorable to you?** While we're on the subject, be on the lookout for Generalized Reciprocity - a tendency to "pay forward", or to "do onto others" what someone else has done to you. There has been [evidence](http://psycnet.apa.org/doiLanding?doi=10.1037%2Fa0031047) of a higher tendency to pass on negative or unfair behaviors than positive ones, so if you feel "wronged" at the moment you're evaluating a contribution, this feeling can influence how you behave toward others. [One study](https://www.nature.com/articles/srep22316) found writing a message to the original perpetrator of an unfair or unjust behavior explaining your feelings can reduce your impulse to pass that unfairness onto others.
 
 # Avoiding biases.
 Knowing about a bias may not be enough to prevent its effects. Many of us just aren't that good at correcting ourselves. This is why it's crucial to take steps wherever possible to avoid biases:
